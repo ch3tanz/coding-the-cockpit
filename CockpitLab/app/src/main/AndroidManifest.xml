@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-feature android:name="android.hardware.type.automotive" android:required="true" />
+
+    <!-- Speed screen (Episodes 10 and 11). CAR_POWERTRAIN and CAR_INFO are normal, granted at install.
+         CAR_SPEED is dangerous: the driver decides at runtime (Episode 10). -->
+    <uses-permission android:name="android.car.permission.CAR_POWERTRAIN" />
+    <uses-permission android:name="android.car.permission.CAR_SPEED" />
+    <uses-permission android:name="android.car.permission.CAR_INFO" />
+
+    <!-- Climate screen (Episode 11). Signature or privileged: only an app signed with the platform's key
+         gets it (Episode 10). On the emulator that key is AOSP's public test key (testkey/README.md).
+         On a real car it is the carmaker's, so there this screen stays locked. -->
+    <uses-permission android:name="android.car.permission.CONTROL_CAR_CLIMATE" />
+    <!-- Vendor properties, here only the emulator's error test property. Signature or privileged too. -->
+    <uses-permission android:name="android.car.permission.CAR_VENDOR_EXTENSION" />
+
+    <application
+        android:icon="@mipmap/ic_launcher"
+        android:label="Cockpit Lab">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

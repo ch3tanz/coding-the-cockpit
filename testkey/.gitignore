@@ -1,0 +1,5 @@
+# AOSP public platform test key: download it, do not commit it (see README.md)
+*.pk8
+*.pem
+*.jks
+*.p12

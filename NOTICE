@@ -1,0 +1,14 @@
+Coding the Cockpit
+Copyright 2026 @ch3tanz
+
+The code and text in this repository are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The Coding the Cockpit name and emblem are not covered by that licence. The emblem is used as the lab app's
+launcher icon:
+
+  CockpitLab/app/src/main/res/mipmap-*/ic_launcher*
+
+If you publish your own version of the app, replace the icon and the app's name.
+
+The Gradle wrapper (gradlew and gradle/wrapper/gradle-wrapper.jar) is part of Gradle, licensed under the
+Apache License, Version 2.0.

@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+*.iml
+local.properties
+build/
+.gradle/
+.kotlin/
+out/
+*.apk
+*.idsig
+# no binaries here: run `gradle wrapper` once to make the jar (see CockpitLab/README.md)
+gradle-wrapper.jar
