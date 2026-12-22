@@ -7,6 +7,7 @@ earlier episodes still runs.
 |---|---|---|
 | Speed | Episode 10, more rows in 11 | Gear and speed by subscription. Model and trim, read once |
 | Climate | Episode 11 | The driver's fan and the climate power, with Read fan, Set fan to 5 and Read test property |
+| Native | Episode 12 | Native libraries and Binder threads in the app's own process, two broadcasts (500 KB and 2 MB), and one gear event through two `Car` objects |
 | `probe` (no screen) | Episode 11 | The wrong calls that throw `IllegalArgumentException`, written to the log |
 
 Everything is in [MainActivity.kt](app/src/main/java/com/ch3tanz/cockpitlab/MainActivity.kt), on purpose:
@@ -28,7 +29,7 @@ adb install -g app/build/outputs/apk/debug/app-debug.apk
 `-g` grants the speed permission at install. Leave it out to see the permission dialog. Gradle needs JDK 17
 or newer; Android Studio brings one.
 
-The Speed screen works straight away. The Climate screen says `Fan: locked`, because this build is signed
+The Speed and Native screens work straight away. The Climate screen says `Fan: locked`, because this build is signed
 with your debug key.
 
 ## Unlock the Climate screen (emulator only)
@@ -53,5 +54,6 @@ adb shell am start --user current -n com.ch3tanz.cockpitlab/.MainActivity --es d
 adb logcat -s CockpitLab
 ```
 
-`screen` takes `speed` or `climate`. `do` takes `read`, `set`, `fault` or `probe`. Every event is logged as
-`PROPERTY event: status=… value=…`. Each screen subscribes only while it is shown.
+`screen` takes `speed`, `climate` or `native`. `do` takes `read`, `set`, `fault`, `probe`, `count`, `send500k`,
+`send2mb` or `busy`. Speed and Climate log every event as `PROPERTY event: status=… value=…`. Native logs how
+long each gear event took. Each screen subscribes only while it is shown.

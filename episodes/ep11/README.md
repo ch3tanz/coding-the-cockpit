@@ -1,6 +1,6 @@
 # Episode 11: Car Property Status & Error Handling
 
-The video is not out yet · [All episodes](../../README.md)
+[Watch the episode](https://www.youtube.com/watch?v=MHytvZKG5AE) · [All episodes](../../README.md)
 
 Turn the climate off, and the fan's value still says 3. Only the status says that you can't use it. This
 episode breaks the app in every way the emulator allows.

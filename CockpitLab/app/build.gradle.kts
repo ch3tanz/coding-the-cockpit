@@ -14,8 +14,8 @@ android {
         minSdk = 35
         targetSdk = 36
         // The episode that last changed the app: bump both when an episode adds a screen or a row.
-        versionCode = 11
-        versionName = "EP 11"
+        versionCode = 12
+        versionName = "EP 12"
     }
 
     compileOptions {
