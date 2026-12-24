@@ -1,6 +1,6 @@
 # Episode 12: The Native Layer: C++, JNI & Binder
 
-The video is not out yet · [All episodes](../../README.md)
+[Watch the episode](https://www.youtube.com/watch?v=Cm3it33-A5o) · [All episodes](../../README.md)
 
 Cockpit Lab is all Kotlin and its APK holds no native library. Its process still runs on C++. This episode
 bets against that, one run at a time, on the app's new Native screen.

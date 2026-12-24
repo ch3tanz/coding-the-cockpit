@@ -22,7 +22,7 @@ here runs on the AAOS emulator in Android Studio, so you need no car.
 | 9 | [Car Property Events](episodes/ep09/README.md) | [Watch](https://www.youtube.com/watch?v=1LJQbWZnc5g) |
 | 10 | [Android Automotive Permissions in Kotlin](episodes/ep10/README.md) | [Watch](https://www.youtube.com/watch?v=J4v3lVMdbpY) |
 | 11 | [Car Property Status & Error Handling](episodes/ep11/README.md) | [Watch](https://www.youtube.com/watch?v=MHytvZKG5AE) |
-| 12 | [The Native Layer: C++, JNI & Binder](episodes/ep12/README.md) | Not out yet |
+| 12 | [The Native Layer: C++, JNI & Binder](episodes/ep12/README.md) | [Watch](https://www.youtube.com/watch?v=Cm3it33-A5o) |
 
 Episodes 1 to 3 explain the platform and have no code:
 [What Is AAOS?](https://www.youtube.com/watch?v=iAUYNCsdwvs) ·
